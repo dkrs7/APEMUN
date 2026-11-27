@@ -1,0 +1,8 @@
+{
+  "name": "APEMUN 2026",
+  "description": "Official online Model United Nations conference portal for APEMUN 2026 featuring UNHRC, UNSC, UNODC, and FIA committees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

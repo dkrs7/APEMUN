@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F4EF;
+    color: #2F2A25;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.bg-apemun-gradient {
+  background: linear-gradient(135deg, #352518 0%, #6D5037 52%, #A68868 100%);
+}
+
+.bg-apemun-gradient-soft {
+  background: linear-gradient(160deg, #FAF8F4 0%, #EFEAE0 58%, #E6DDD0 100%);
+}
+
+.text-apemun-gradient {
+  background: linear-gradient(135deg, #2F2014 0%, #7C5C3E 55%, #A68664 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
